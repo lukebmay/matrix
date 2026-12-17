@@ -9,6 +9,12 @@ Vanilla JS Matrix rain business-card homepage for lukemay.com.
 It is a submodule. The monorepo root shell loads `./matrix/*`.
 It deploys to `/home/luke/www/matrix/`.
 
+The document at `/matrix/` uses the title `Luke B. May`. The
+description is `Luke Benjamin May. Full stack web developer, software engineer, agentic engineer, and graduate CS instructor.`
+Its canonical address is `https://lukemay.com/`. The kiosk
+document is `noindex`. Role links on the card use
+`https://lukemay.com`.
+
 How it is built: [`architecture.md`](./architecture.md). Words:
 [`glossary.md`](./glossary.md). Product checks:
 [`acceptance.md`](./acceptance.md). Bugs:

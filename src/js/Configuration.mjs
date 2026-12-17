@@ -74,7 +74,7 @@ function wrapWords(text, maxWidth) {
 }
 
 // Homepage copy (shared by grid sizing + createScene so grid tracks content).
-const SITE = "https://www.lukemay.com";
+const SITE = "https://lukemay.com";
 const ROLE_SPECS = [
   { text: "Luke Benjamin May", href: `${SITE}/resume` },
   { text: "Full Stack Web Developer", href: `${SITE}/game-of-life` },
