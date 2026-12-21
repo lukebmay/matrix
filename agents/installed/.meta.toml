@@ -1,8 +1,8 @@
 schema = 1
 tool_version = "0.7.1"
-catalog_version = "0.9.24"
+catalog_version = "0.9.25"
 installed_at = "2026-11-06T22:30:21+00:00"
-updated_at = "2026-12-21T21:54:51+00:00"
+updated_at = "2026-12-21T22:52:23+00:00"
 
 [[files]]
 id = "ansi-colors"
@@ -55,16 +55,16 @@ read_when = "Writing or reviewing Bash scripts."
 [[files]]
 id = "css"
 path = "languages/css.md"
-version = "1.1.2"
-sha256 = "cf3413f4883a0c8129c9df9581406232cd8fa3532fd7ff158d131b123b869194"
+version = "1.1.3"
+sha256 = "a5dc4b32ba2098039eaadb43a544bef5b8d653e0fce86dac79431f1a47bff3ce"
 title = "CSS"
 read_when = "Writing or reviewing CSS."
 
 [[files]]
 id = "html"
 path = "languages/html.md"
-version = "1.1.2"
-sha256 = "b8f16e5e9699b0c2c414efd43d249ddf3b18888051673011be552bc8a09886b3"
+version = "1.1.3"
+sha256 = "11747314fc67282de53a6452571af5c8489c6e70d12b332d14f9a2d24dfbb24f"
 title = "HTML"
 read_when = "Writing or reviewing HTML."
 
@@ -75,6 +75,14 @@ version = "1.1.2"
 sha256 = "5d8b9d7a3b7dd169c72619764e94a102d5f5d66860c69f6074d15c3499cc6178"
 title = "JavaScript"
 read_when = "Writing or reviewing JavaScript."
+
+[[files]]
+id = "modern-web"
+path = "languages/modern-web.md"
+version = "1.0.0"
+sha256 = "15962c9c63a4b4a04c362ba2f55f8e55dfe2219952f9e98ccb257abc3480b1b9"
+title = "Modern web"
+read_when = "Implementing or changing browser UI, forms, accessibility, or frontend performance."
 
 [[files]]
 id = "web-frontend"
@@ -95,16 +103,16 @@ read_when = "Writing or editing markdown docs, plans, tasks, or README prose."
 [[files]]
 id = "scripting"
 path = "scripting.md"
-version = "2.12.0"
-sha256 = "7c85e0cc199e91e3b1e6f812faa5c5f163a9504dd085df349bb2d387dba72fa2"
+version = "2.12.1"
+sha256 = "eca3fd1f3f2574bd99a4f10287dbe2165c28241f32714d9464ef483333330d7c"
 title = "Scripting"
 read_when = "Writing or changing shell/Python scripts, installers, CLI tools, bin entries, or launching user-visible apps from a Grok agent."
 
 [[files]]
 id = "secrets"
 path = "secrets.md"
-version = "1.1.1"
-sha256 = "a63ab7f0d881ee09056f9834767379a943c1985f5d5bbca97e18ba89a7a36539"
+version = "1.1.2"
+sha256 = "babe571b06509f3862233e35eca845a89c18b6d87b865486170553fed04b96c8"
 title = "Secrets store notes"
 read_when = "When handling project secret locations or agents/secrets.md finds."
 
@@ -119,7 +127,7 @@ read_when = "Before a checkout on another machine, open this file. Also before S
 [[files]]
 id = "testing"
 path = "testing.md"
-version = "3.1.4"
-sha256 = "23f9eac5c6735e0fcf54be92955918c5b97f8610251a953a963a09c3fe37c714"
+version = "3.1.5"
+sha256 = "15448baab6bc01e390cfc589d629cbeeb2c9193151a50196180ea3398479263e"
 title = "Testing"
 read_when = "Adding tests, changing test strategy, or enabling an optional feature."

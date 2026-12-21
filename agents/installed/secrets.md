@@ -1,6 +1,8 @@
 ---
 title: Secrets store notes
 order: 25
+requires:
+  - installed/security.md
 ---
 
 # Secrets (contextual names only)

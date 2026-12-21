@@ -1,6 +1,8 @@
 ---
 title: HTML
 order: 200
+requires:
+  - installed/languages/modern-web.md
 ---
 
 # HTML

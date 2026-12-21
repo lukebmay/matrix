@@ -4,33 +4,38 @@
 
 ## Goal
 
-The catalog installed here was 0.9.23 and is now 0.9.24.
-A later agent reads `agent-handbook changelog 0.9.23`
+The catalog installed here was 0.9.24 and is now 0.9.25.
+A later agent reads `agent-handbook changelog 0.9.24`
 and brings the code in line with that range. This plan
 does not make those product edits. It does not copy the
 changelog. Each correction is a `handbook-<topic>` plan,
 and this file lists them. This plan stays off the queue.
 
-`agents/agent-handbook.toml` was written from the ids
-already installed. The declaration script printed no
-`note:` line, so no id was left out.
+`modern-web` was installed because `css` and `html`
+require it. No other id was installed. No id was
+uninstalled. No amend file was found.
 
 ## Guide
 
 [`handbook-updates.md`](../../handbook-updates.md). The
-range is `agent-handbook changelog 0.9.23`. A newer entry
+range is `agent-handbook changelog 0.9.24`. A newer entry
 replaces an older one on the same rule.
 
 ## Checks
 
 `catalog_version` in `agents/installed/.meta.toml` is
-`0.9.24`. `agent-handbook update` refreshed `scripting` to
-2.12.0. It did not pass `--all`, so `local-agents` stays
-uninstalled. That is not a plan. It left root `AGENTS.md`.
-It did not migrate a legacy layout. No file moved out of
-`agents/installed/`. Catalog 0.9.24 changed no handbook
-seeds, so the project handbook, role files, plans guide,
-and architecture files were left. This plan is absent from
+`0.9.25`. `agent-handbook update` refreshed `css`, `html`,
+`scripting`, `secrets`, and `testing`. It did not pass
+`--all`, so `local-agents` stays uninstalled. That is not
+a plan. It left root `AGENTS.md`. It did not migrate a
+legacy layout. No file moved out of `agents/installed/`.
+Catalog 0.9.25 adds the requires-reading sentences under
+Finding a rule. Those sentences are in `handbook.md`.
+The extension and override rows no longer describe a
+same-path file. `architecture.md` is the filled guide.
+There is no `architecture/` directory, so that file stays.
+`project.md` already says `What this is`. Stack and
+Conventions are filled. This plan is absent from
 [`../../priority.md`](../../priority.md).
 
 ## This tree
@@ -54,7 +59,8 @@ Read on this update. Archived plans and
 
 The product has no slot that takes a user label and no
 slot that takes a command word. Nothing lags the
-command-words rule.
+command-words rule. Nothing in the product lags the
+requires rule.
 
 ## Corrections
 
