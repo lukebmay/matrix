@@ -1,3 +1,7 @@
+---
+role: orchestrator
+---
+
 # Orchestrator
 
 When to use: The user said "Orchestrate this task" or "Orchestrate

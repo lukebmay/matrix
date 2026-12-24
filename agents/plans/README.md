@@ -234,7 +234,7 @@ the user says to.
 The orchestrator sets `in-progress` when it starts the developer.
 The developer writes the note on `task.md` before returning:
 what changed, why, and how it was checked. How that note is
-written is [Clarity](../handbook.md#clarity). The developer does not
+written is [Clarity](../installed/handbook.md#clarity). The developer does not
 change the status and does not move the directory.
 
 The code reviewer writes `cr-01.md`, `cr-02.md`, and so on, in

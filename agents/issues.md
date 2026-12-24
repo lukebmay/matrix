@@ -6,6 +6,8 @@ order: 40
 
 # Issues
 
+When to use: Filing a bug, reading a known miss, or about to put a bug story into architecture
+
 **Owner:** agent. Agents read and write this file.
 
 Bugs live here. They are not stone, and they are not the design.
