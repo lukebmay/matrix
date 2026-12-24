@@ -29,4 +29,4 @@ The guide text lives in the Modern Web Guidance plugin. Chrome publishes it. Edg
 
 ## Baseline
 
-The project's Baseline target is a sentence in that project's guide (`project.md` or `architecture.md`). When the guide is silent, Widely available stands. Do not put that sentence in root `AGENTS.md`. `agent-handbook update` overwrites that file.
+The project's Baseline target is a sentence in that project's guide (`project.md` or `architecture/facts.md`). There is no `architecture.md`. When the guide is silent, Widely available stands. Do not put that sentence in root `AGENTS.md`. `agent-handbook update` overwrites that file.
