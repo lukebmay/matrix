@@ -28,15 +28,15 @@ misses a test that covers the behavior and never says the
 symbol, a rename, and a mention that cannot be affected.
 
 The kind of change decides the check. The kinds are catalog
-`testing.md`, What kind of change. Test while you work, on
-the code you are touching. Before the edit, run the behavior
-check when a failing run would show what the change has to
-do. A task line that says "no tests" does not cancel a
-behavior check. "No full suite" means do not run every
-story. You do not start the tester. The orchestrator does.
-A behavior change gets a tester. A rename, a test-only edit,
-and a tool bump do not. An example in that section is one
-case of the kind.
+`testing.md`, What kind of change. The developer, while
+developing, runs tests to see the baseline, to experiment,
+and to verify the behavior. Before the edit, run the
+behavior check when a failing run would show what the
+change has to do. A task line that says "no tests" does
+not cancel that. "No full suite" means do not run every
+story. You do not start the tester. A rename, a test-only edit,
+and a tool bump do not. An example in that
+section is one case of the kind.
 
 When the task is a bug, reproduce it if that is possible and not
 expensive.
